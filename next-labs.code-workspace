@@ -1,0 +1,10 @@
+{
+  "folders": [
+    { "path": "." }
+  ],
+  "settings": {
+    // Shared, boring-safe defaults for *all* folders opened in this workspace
+    "editor.formatOnSave": true,
+    "files.eol": "\n"
+  }
+}

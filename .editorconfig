@@ -1,0 +1,24 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+# Default to 2 for web stack - a lot of JS/TS + JSX/TSX, and the ecosystem default is 2
+indent_size = 2
+
+# Markdown — don’t strip trailing spaces (used for hard line breaks)
+[*.{md,markdown}]
+trim_trailing_whitespace = false
+# Don’t force hard wrapping; let Prettier handle it
+max_line_length = off
+
+# .env files — keep as-is, no trailing newline enforced
+[.env*]
+insert_final_newline = false
+
+# Makefiles must use tabs
+[Makefile]
+indent_style = tab
+tab_width = 4
